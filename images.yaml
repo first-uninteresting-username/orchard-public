@@ -7,5 +7,5 @@ free-games: ghcr.io/feldorn/free-games-claimer:2.12.24
 headplane: ghcr.io/tale/headplane:0.8.2
 headscale: ghcr.io/juanfont/headscale:0.29.6
 miniflux: miniflux/miniflux:2.3.4
-music: deluan/navidrome:0.64.2
+music: deluan/navidrome:0.65.0
 omniroute: diegosouzapw/omniroute:3.8.52
